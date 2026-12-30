@@ -1,3 +1,13 @@
+# Pocket release 2026-12-29 (openfpgaOS core 1.2.0, OS 1.2.0):
+# pocket/os.bin, ap_core.sof (os25) and these images. The boot code in the images
+# is that of 1.1.2; it runs every os.bin with the same link id (c0e98ace).
+# os20: CPU/memory 95/158.3 MHz, seed 67, setup +0.045 ns, worst hold +0.022 ns
+# os25: CPU/memory 100/160 MHz, seed 37, setup +0.008 ns, worst hold +0.092 ns
+# os20, os25: the files of 1.1.2, unchanged.
+# The logic passes every timing check. The memory pins do not on paper: their clock
+# phase was measured on one Pocket at 158.3 MHz and is carried over to 160 MHz.
+# loader.bin unchanged. Other entries keep their prior provenance; images not
+# listed here predate this kernel. Earlier notes below describe earlier images.
 # Pocket release 2026-12-29 (openfpgaOS core 1.1.2, OS 1.1.2):
 # pocket/os.bin, ap_core.sof (os25) and these images. They carry the boot code from
 # the same firmware build as os.bin; pair them only with each other.
@@ -62,6 +72,6 @@
 a31391dd00da16333bade23b6c337fdf  ./mister/os.bin
 c65c24df2166781b365f31bce237d3f3  ./pocket/ap_core.sof
 48c625e82daf68d14680893ac8cb27af  ./pocket/loader.bin
-30df81c2ac471c0d9e0f939f3d0b8995  ./pocket/os.bin
+d0513baea5f27822a886863bd99288a6  ./pocket/os.bin
 56fec46d49977f1243afa85cd1534ed8  ./pocket/os20.rbf_r
 453d38bc9254c579fccd06a6884fcf8f  ./pocket/os25.rbf_r
