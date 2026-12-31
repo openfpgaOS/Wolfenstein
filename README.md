@@ -104,6 +104,13 @@ When saving, the name is pre-filled with the map and current date/time
 Wired controllers through the cartridge-slot SNAC adapter (SNES, PSX, …) work
 out of the box and map the same way.
 
+### Xbox controller through a ChisLink
+
+With a ChisLink in the link port, one Xbox Wireless Controller
+works as player 1, without the dock. It connects by itself after the start, which
+can take 30 seconds. The first time, hold its pair button until the light blinks
+fast. View is Select and Menu is Start.
+
 ---
 
 ## Building from source
